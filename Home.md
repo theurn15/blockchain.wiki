@@ -4,7 +4,9 @@ Link: https://github.com/theurn15/blockchain
 
 Overview
 --------
-The Blockchain component in this repository provides a simplified, educational implementation of a blockchain ledger used to record encrypted model‐weight transactions during federated learning. It is not intended for production use—rather, it demonstrates how model updates can be securely packaged, transmitted, and aggregated in a transparent, tamper‐evident manner.
+The Blockchain component in this repository provides a simplified, educational implementation of a blockchain ledger used to record encrypted model‐weight transactions during federated learning. It is not intended for production use—rather, it demonstrates how model updates can be securely packaged, transmitted, and aggregated in a transparent, tamper‐evident manner. This repository is inspired by the framework presented in:
+
+Alshareet, O., Awasthi, A. “A Novel Framework for Integrating Blockchain-Driven Federated Learning with Neural Networks in E‑Commerce.” Journal of Network and Systems Management 33, 56 (2025). https://doi.org/10.1007/s10922-025-09928-x
 
 Key features:
 - Block structure: Each block contains an index, timestamp, proof (nonce), previous block’s hash, and a list of transactions.
@@ -16,6 +18,8 @@ File Location
 -------------
 All blockchain code resides in:
 blockchain.py
+
+link:  https://github.com/theurn15/blockchain
 
 The Blockchain class lives alongside federated‐learning logic (in the same Python script) to demonstrate how each client’s local model weights get recorded and how the server adds an aggregated block.
 
